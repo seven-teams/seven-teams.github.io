@@ -10,7 +10,7 @@ tags:
 <br>
 Dear Sahaja Yogis and Sahaja Yoginīs,<br>
 <br>
-We are pleased to let you know that 4 Photos of the special event <font color="Crimson"><b></b></font> have been uploaded to <font color="DarkGreen"><b>Eternal Moments</b></font>: 4 high resolutions from the Named Collections.<br>
+We are pleased to let you know that 4 Photos of the special event <font color="Crimson"><b>198x-0000 Event, UK</b></font> have been uploaded to <font color="DarkGreen"><b>Eternal Moments</b></font>: 4 high resolutions from the Named Collections.<br>
 The direct link to the 4 Photos in the smallest gallery: <a href="https://eternalmoments.smugmug.com/Collections/Alessandra-Pallini-Collection/198x"> Collection 198x</a>.<br>
 <br>
 Please kindly share the links with all our brothers and sisters.<br>
