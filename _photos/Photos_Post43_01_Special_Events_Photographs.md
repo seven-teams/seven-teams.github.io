@@ -1,6 +1,6 @@
 ---
 title: 'Photos Post 43: Special Events (after 1975), Part 01'
-date: 2026-11-`6
+date: 2026-11-16
 permalink: /photos/2026/1116
 tags:
   - green @ Updates
