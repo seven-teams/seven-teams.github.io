@@ -9,7 +9,7 @@ tags:
 <br>
 <div style="text-align: center"><img src="https://pub-b6058b8fc5314638989cdd5e49178be6.r2.dev/2025_45_Australia.png" /></div>
 
-<div style="text-align: center"><img src="" /></div>
+<div style="text-align: center"><img src="https://pub-b6058b8fc5314638989cdd5e49178be6.r2.dev/1991-0414_Shri_Ganesha_Puja_Ganesha_Gives_Us_Maryadas_Meditation_Room_Ashram_Canberra_Australia_03_(Yogi_Mahajan_Collection).jpg" /></div>
 
 <br>
 <p style="color:DarkGreen; text-align:center">
