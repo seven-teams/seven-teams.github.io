@@ -11,7 +11,7 @@ tags:
 
 <p>
 <font color="DarkGreen">"<b>Today is the birthday of Śhrī Guru Nāṇaka.</b> It is being celebrated throughout the world with so much of zeal that I have not seen in India. For the first time, it has been advertised in so many papers and by different means.<br>
-Guru Nāṇaka always talked of Sahaja Yoga. “Everything else,” He said, “is just showing off.” About religion, He said that “Observing fasts, going on pilgrimage, etc., are just meant to show off. Now you have to discover the power that is within you and establish it.” Guru Nāṇaka kept on repeating the same thing again and again.<br>
+<b>Guru Nāṇaka always talked of Sahaja Yoga. “Everything else,” He said, “is just showing off.” About religion, He said that “Observing fasts, going on pilgrimage, etc., are just meant to show off. Now you have to discover the power that is within you and establish it."</b>" Guru Nāṇaka kept on repeating the same thing again and again.<br>
 ...... Guru Nāṇaka always talked of the Spirit. He explained it very clearly, but no one heeded what he wrote. They will just put a finger on the couplet and read it out. Could we understand him this way? If we go through his writings properly and absorb it, then the whole śhabda jālam [web of words], in which most of the people are caught, will come to an end. See the condition of Sikhs! Without looking within and experiencing the innate energy, how could one follow Sikh religion? Only this is the teaching of Guru Nāṇaka, this is what is called ‘Sikh’ [learning]. All the Saints of that age had the discretion to know who is a Saint and who is not. All the gurus incorporated their poems and experiences in Guru Grantha and that is why Guru Grantha is revered so much. Only the renowned gurus contributed to it. They were so spiritual that they did churning of all the religious Scriptures and put the substance in Guru Grantha.
 That is what we do in Sahaja Yoga. <b>We do not follow any particular Saint or Incarnation; we respect all of them and strike a balance.</b></font><br>
 <font size="+0"><b>1999-1123 Śhrī Guru Nāṇaka Jayanti (Hindi), House, Noida, Uttar Pradesh, India</b></font>
@@ -47,7 +47,7 @@ All of Them were created by Ādi Śhakti. All these Gurus were created by Her. A
 Uh we have celebrated one Guru Pūjā uh-uh-uh ... and the, as you know that Guru Nāṇak was also the Incarnation of the Primordial Master, the same Spirit came on this Earth. And the He's the One who tried to re-establish the work of Muhammad.<br>
 Muhammad was the Incarnation of the same Spirit, the Primordial Master. He came on this Earth to establish the religion.<br>
 Islam is the name of that religion, is the religion of every Sahaja Yogi, of every Christian, of every Hindu. We all belong to One Religion which believes in expanding our ourne ... awareness to the new perception of collectivity: from human level to the higher level, where you can perceive and manifest the Divine Power. This is the religion we are following.<br>
-<b>All the religions were established on this Earth to create the seekers. You are the seekers: you are the Men of God. Now, all of you have to become Prophets. And to become Prophets, today's Sahaja Yoga has taken the form of Mahā Yoga. All of you have to become Prophets.</b>"</font><br>
+All the religions were established on this Earth to create the seekers. You are the seekers: you are the Men of God. Now, all of you have to become Prophets. And to become Prophets, today's Sahaja Yoga has taken the form of Mahā Yoga. All of you have to become Prophets."</font><br>
 <font size="+0"><b>1980-1123 Śhrī Guru Nāṇaka Jayanti Pūjā, You Are to Become Prophets, Temple of All Faiths, Hampstead, London, UK (perhaps Caxton Hall)</b></font>
 </p>
 
@@ -69,7 +69,7 @@ May God bless you."</b></font><br>
 </p>
 
 <p style="text-align:center;">
-<font color="Teal"><b>Know that in every heart that beats<br>
+<font color="DarkRed"><b>Know that in every heart that beats<br>
 The Lord of Life has His mansion.<br>
 It is through the Guru’s teaching<br>
 We merge in the Formless One.<br>
@@ -112,12 +112,12 @@ The bliss that I feel is beyond words<br>
 </p>
 
 <p>
-<font color="green"><b>Guruon kī Guru</b></font><br>
+<font color="blue"><b>Guruon kī Guru</b></font><br>
 <a href="https://seven-teams.github.io/Videos_Links.html">video</a>
 </p>
 
 <p>
-<font color="green"><b>Bhaiyakayataya (When we belong to God what is to fear) by Nirmal Sangeet Sarita (1990-0310 Australia)</b></font><br>
+<font color="blue"><b>Bhaiyakayataya (When we belong to God what is to fear) by Nirmal Sangeet Sarita (1990-0310 Australia)</b></font><br>
 <a href="https://youtu.be/47fMsue7fs8">video</a> 
 </p>
 
