@@ -80,7 +80,7 @@ Destroys the greatest of sins</b><br>
 </p>
 
 <p>
-<font color="DarkRed">"It is said in Marathi that: "Forgiveness is the decoration of a vīra." Vīra is the brave. Only the brave could forgive.<br>
+<font color="DarkRed">"<b>It is said in Marathi that: "Forgiveness is the decoration of a vīra." Vīra is the brave. Only the brave could forgive.</b><br>
 Now, how many of us really know how to forgive others [laughing:] and to love others?<br>
 So many write that, "Mother, my heart is like a stone." So now you jump in the sea! What are you doing here? Stones must go to the sea. Or they say, "My heart is not open." I say, "Why do you write like this?" "Because I'm very, very frank and honest." With whom are you honest? For such people there is no Sahaj Yog. They should really leave Sahaja Yoga and go away.<br>
 Sahaja Yoga is meant for people who have a very large heart where [laughing:] Christ could be adorned. He's to be restored upon that great heart of yours. In every way one has to enlarge the heart.<br>
@@ -89,18 +89,18 @@ As you know about the French, they call themselves Christians. Italians, who hav
 People think Christianity means licentiousness, permissiveness, drunkenness, abandonment of all the values, while Christ was just the opposite of.<br>
 Absolutely, He did not need any values. He was guṇātīt. He is dharmātīt, everything. But how He lived on this Earth, such an ideal!<br>
 So before us we have got a great ideal. We don't have to follow the ideals of these horrible kings who lived there. But we have to follow the ideal of Christ and those kings who followed the ideal of Christ. Because if you are following Him, the path that you are following has to be, the essence of Christ's life is a pure life of love and sacrifice. This is what one has to follow.<br>
-Throughout His life, He has been using this essence just to establish Himself in our Āgñyā chakra and that's what He's worked very, very hard to do that. Let us not do anything to let Him down in our character."</font><br>
+<b>Throughout His life, He has been using this essence just to establish Himself in our Āgñyā chakra and that's what He's worked very, very hard to do that. Let us not do anything to let Him down in our character.</b>"</font><br>
 <font size="+0"><b>1985-1224 Talk to Sahaja Yogis (Christmas Eve), before the Evening Program, Pune, Maharashtra, India</b></font>
 </p>
 
 <div style="text-align: center"><img src="https://pub-1e517d8c73a64c9c82977d676b1fff72.r2.dev/FT0344.png" /></div>
 
 <p style="text-align:center;">
-<font color="DarkRed"><b>"So, they say 'Merry Christmas' is enjoyment for joy. Out of peace comes the joy, the light of joy, the happiness.</b><br>
+<font color="DarkRed"><b>"So, they say 'Merry Christmas' is enjoyment for joy. Out of peace comes the joy, the light of joy, the happiness.<br>
 I wish peace for the whole world, for the whole nation, to understand to give up all the strives, all the false battles, for money and for power, all wrong ideas that they are different from each other, and come under the banner of Sahaja Yoga and enter into the Kingdom of God, where they are invited with all respect and love.<br>
 I wish peace to all of them, to all the countries, all the human beings: in their families, in their hearts, with their children, with all of them. Let there be peace, let their heart emit peace, their tongues speak with peace, their eyes see nothing but peace.<br>
 All this has to change, tremendous change has to take place. ......<br>
-<b>I bless all of you to be the channels of that peace, to be beautiful channels of that peace, to be glorious channels of that peace, to be great children of your Mother, who is so proud of you.<br>
+I bless all of you to be the channels of that peace, to be beautiful channels of that peace, to be glorious channels of that peace, to be great children of your Mother, who is so proud of you.<br>
 May God bless you."</b></font><br>
 <font size="+0"><b>1981-1225 Christmas Pūjā, You Have to Be Peaceful, Āśhram, 44 Chelsham Road, Clapham, London, UK</b></font><br>
 <br>
